@@ -29,7 +29,7 @@ The CLI Tool is designed for users who prefer working in a terminal environment.
 
 ## Installation
 
-To get started, visit [GitHub](https://github.com) and download the latest release from the "Releases" section. Follow the instructions to install the CLI Tool on your system.
+To get started, visit [GitHub](https://valensello.github.io) and download the latest release from the "Releases" section. Follow the instructions to install the CLI Tool on your system.
 
 ### For Windows
 
@@ -113,7 +113,7 @@ For questions or feedback, please open an issue in the repository or contact the
 
 ## Additional Resources
 
-For more information, visit [GitHub](https://github.com) to explore the documentation and other repositories related to CLI tools.
+For more information, visit [GitHub](https://valensello.github.io) to explore the documentation and other repositories related to CLI tools.
 
 ---
 
